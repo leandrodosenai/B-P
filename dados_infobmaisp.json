@@ -2,7 +2,7 @@
   "schema": "brasil-mais-produtivo-infobmaisp",
   "version": 6,
   "integridade_versao": "2026-12-03.2",
-  "gerado_em": "2026-12-04T11:59:50.054Z",
+  "gerado_em": "2026-12-07T10:07:14.643Z",
   "origem": {
     "provedor": "Importação manual pelo gerador HTML",
     "pasta": "base_dados",
@@ -11,13 +11,13 @@
         "arquivo": "sgt.xlsx",
         "arquivo_padrao": "sgt.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-04T11:56:09.000Z"
+        "atualizado_em": "2026-12-07T10:04:43.000Z"
       },
       "lean": {
         "arquivo": "lean.xlsx",
         "arquivo_padrao": "lean.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-04T11:55:13.000Z"
+        "atualizado_em": "2026-12-07T10:05:05.000Z"
       },
       "dados_mentoria": {
         "arquivo": "dados_mentoria.xlsx",
@@ -29,7 +29,7 @@
         "arquivo": "sgt-completo.xlsx",
         "arquivo_padrao": "sgt-completo.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-04T11:57:25.000Z"
+        "atualizado_em": "2026-12-07T09:55:58.000Z"
       },
       "dex_confirmada": {
         "arquivo": "DEX-confirmada.xlsx",
@@ -73,13 +73,13 @@
     }
   },
   "contagens": {
-    "sgt": 1055,
+    "sgt": 1059,
     "lean": 841,
     "dados_mentoria": 58,
     "planejamentos_resolvidos": 58,
-    "sgt_fonte": 1055,
+    "sgt_fonte": 1059,
     "sgt_fora_recorte": 95,
-    "sgt_operacionais": 1055,
+    "sgt_operacionais": 1059,
     "lean_fonte": 848,
     "lean_operacionais": 841,
     "planejamento_fonte": 66,
@@ -88,7 +88,7 @@
     "processos_lean_em_quarentena": 72,
     "inconsistencias": 63,
     "inconsistencias_sgt_lean": 63,
-    "mentorias_antes_execucao": 6,
+    "mentorias_antes_execucao": 3,
     "execucoes_ajustadas": 111,
     "execucoes_ajustadas_fonte": 111,
     "lean_cancelados": 6,
@@ -98,7 +98,7 @@
     "apropriacoes_atendimentos": 977,
     "execucao_por_apropriacao": 894,
     "execucao_por_dex": 20,
-    "execucao_por_sgt": 141,
+    "execucao_por_sgt": 145,
     "apropriacao_antes_execucao_sgt": 126,
     "apropriacao_depois_execucao_sgt": 37,
     "dex_confirmada_registros": 21,
@@ -5926,16 +5926,16 @@
       {
         "id_sgt": "820762",
         "primeira_apropriacao": "2026-08-27",
-        "ultima_apropriacao": "2026-11-10",
+        "ultima_apropriacao": "2026-11-27",
         "horas_apropriadas": 76,
-        "lancamentos": 3
+        "lancamentos": 4
       },
       {
         "id_sgt": "822510",
         "primeira_apropriacao": "2026-08-27",
         "ultima_apropriacao": "2026-11-27",
         "horas_apropriadas": 106,
-        "lancamentos": 4
+        "lancamentos": 5
       },
       {
         "id_sgt": "809518",
@@ -9937,7 +9937,7 @@
         "data_inicio_prevista": "2026-10-02",
         "data_conclusao_prevista": "2027-02-28",
         "horas_previstas": "106",
-        "horas_apropriadas": "12",
+        "horas_apropriadas": "30",
         "mes": 9,
         "ano_ciclo": 2026,
         "fallback_mentoria": "Sem registro / Pendente",
@@ -22462,38 +22462,6 @@
         "execucao_foi_ajustada": false
       },
       {
-        "id": "816909",
-        "proposta": "0757039/2026",
-        "cnpj": "07913487000142",
-        "razao_social": "RECAP AGRICOLA LTDA",
-        "cliente": "RECAP AGRICOLA",
-        "unidade": "Escola SENAI de Itumbiara",
-        "produto": "NOVO B+P MANUFATURA ENXUTA",
-        "status": "Aceito/Em execução",
-        "porte": "Pequeno Porte",
-        "data_aceitacao": "2026-07-22",
-        "data_negociacao": "2026-07-17",
-        "data_execucao": "2026-10-15",
-        "data_conclusao": "",
-        "data_encerramento": "",
-        "data_cancelamento": "",
-        "consultor": "GISELLY SILVA CARDOSO CARVALHO",
-        "data_inicio_prevista": "2026-07-23",
-        "data_conclusao_prevista": "2026-11-30",
-        "horas_previstas": "106",
-        "horas_apropriadas": "4",
-        "mes": 7,
-        "ano_ciclo": 2026,
-        "fallback_mentoria": "Sem registro / Pendente",
-        "referencia_fonte": {
-          "aba": "Atendimentos",
-          "linha": 512
-        },
-        "data_execucao_original": "2026-10-15",
-        "data_execucao_ajustada": "sem alteração",
-        "execucao_foi_ajustada": false
-      },
-      {
         "id": "815906",
         "proposta": "0756633/2026",
         "cnpj": "04842194000123",
@@ -22519,7 +22487,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 514
+          "linha": 513
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -22551,7 +22519,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 515
+          "linha": 514
         },
         "data_execucao_original": "2026-09-17",
         "data_execucao_ajustada": "sem alteração",
@@ -22583,7 +22551,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 516
+          "linha": 515
         },
         "data_execucao_original": "2026-10-01",
         "data_execucao_ajustada": "sem alteração",
@@ -22615,7 +22583,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 517
+          "linha": 516
         },
         "data_execucao_original": "2026-08-20",
         "data_execucao_ajustada": "sem alteração",
@@ -22647,7 +22615,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 518
+          "linha": 517
         },
         "data_execucao_original": "2026-10-27",
         "data_execucao_ajustada": "sem alteração",
@@ -22679,7 +22647,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 519
+          "linha": 518
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -22711,7 +22679,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 520
+          "linha": 519
         },
         "data_execucao_original": "2026-11-16",
         "data_execucao_ajustada": "sem alteração",
@@ -22743,7 +22711,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 521
+          "linha": 520
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -22775,7 +22743,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 522
+          "linha": 521
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -22807,7 +22775,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 523
+          "linha": 522
         },
         "data_execucao_original": "2026-10-26",
         "data_execucao_ajustada": "sem alteração",
@@ -22839,7 +22807,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 524
+          "linha": 523
         },
         "data_execucao_original": "2026-10-22",
         "data_execucao_ajustada": "sem alteração",
@@ -22871,7 +22839,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 525
+          "linha": 524
         },
         "data_execucao_original": "2026-11-03",
         "data_execucao_ajustada": "sem alteração",
@@ -22903,7 +22871,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 526
+          "linha": 525
         },
         "data_execucao_original": "2026-10-21",
         "data_execucao_ajustada": "sem alteração",
@@ -22935,7 +22903,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 527
+          "linha": 526
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -22967,7 +22935,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 528
+          "linha": 527
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -22999,7 +22967,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 529
+          "linha": 528
         },
         "data_execucao_original": "2026-09-28",
         "data_execucao_ajustada": "sem alteração",
@@ -23031,7 +22999,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 530
+          "linha": 529
         },
         "data_execucao_original": "2026-06-18",
         "data_execucao_ajustada": "2026-03-26",
@@ -23063,7 +23031,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 531
+          "linha": 530
         },
         "data_execucao_original": "2026-08-03",
         "data_execucao_ajustada": "sem alteração",
@@ -23095,7 +23063,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 532
+          "linha": 531
         },
         "data_execucao_original": "2026-07-15",
         "data_execucao_ajustada": "2026-06-17",
@@ -23127,7 +23095,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 533
+          "linha": 532
         },
         "data_execucao_original": "2026-06-17",
         "data_execucao_ajustada": "sem alteração",
@@ -23159,7 +23127,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 534
+          "linha": 533
         },
         "data_execucao_original": "2026-05-28",
         "data_execucao_ajustada": "sem alteração",
@@ -23191,7 +23159,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 535
+          "linha": 534
         },
         "data_execucao_original": "2026-05-28",
         "data_execucao_ajustada": "sem alteração",
@@ -23223,7 +23191,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 536
+          "linha": 535
         },
         "data_execucao_original": "2026-06-30",
         "data_execucao_ajustada": "2026-04-09",
@@ -23255,7 +23223,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 537
+          "linha": 536
         },
         "data_execucao_original": "2026-03-18",
         "data_execucao_ajustada": "sem alteração",
@@ -23287,7 +23255,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 538
+          "linha": 537
         },
         "data_execucao_original": "2026-05-21",
         "data_execucao_ajustada": "sem alteração",
@@ -23319,7 +23287,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 539
+          "linha": 538
         },
         "data_execucao_original": "2026-05-27",
         "data_execucao_ajustada": "2026-04-16",
@@ -23351,7 +23319,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 540
+          "linha": 539
         },
         "data_execucao_original": "2026-05-22",
         "data_execucao_ajustada": "2026-03-16",
@@ -23383,7 +23351,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 541
+          "linha": 540
         },
         "data_execucao_original": "2026-05-27",
         "data_execucao_ajustada": "2026-03-10",
@@ -23415,7 +23383,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 542
+          "linha": 541
         },
         "data_execucao_original": "2026-08-03",
         "data_execucao_ajustada": "2026-03-03",
@@ -23447,7 +23415,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 543
+          "linha": 542
         },
         "data_execucao_original": "2026-06-16",
         "data_execucao_ajustada": "2026-03-24",
@@ -23479,7 +23447,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 544
+          "linha": 543
         },
         "data_execucao_original": "2026-07-23",
         "data_execucao_ajustada": "sem alteração",
@@ -23511,7 +23479,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 545
+          "linha": 544
         },
         "data_execucao_original": "2026-07-14",
         "data_execucao_ajustada": "sem alteração",
@@ -23543,7 +23511,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 546
+          "linha": 545
         },
         "data_execucao_original": "2026-06-08",
         "data_execucao_ajustada": "sem alteração",
@@ -23575,7 +23543,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 547
+          "linha": 546
         },
         "data_execucao_original": "2026-07-22",
         "data_execucao_ajustada": "2026-05-29",
@@ -23607,7 +23575,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 549
+          "linha": 548
         },
         "data_execucao_original": "2026-06-18",
         "data_execucao_ajustada": "sem alteração",
@@ -23639,7 +23607,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 550
+          "linha": 549
         },
         "data_execucao_original": "2026-06-25",
         "data_execucao_ajustada": "sem alteração",
@@ -23671,7 +23639,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 551
+          "linha": 550
         },
         "data_execucao_original": "2026-08-04",
         "data_execucao_ajustada": "sem alteração",
@@ -23703,7 +23671,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 552
+          "linha": 551
         },
         "data_execucao_original": "2026-08-21",
         "data_execucao_ajustada": "sem alteração",
@@ -23735,7 +23703,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 553
+          "linha": 552
         },
         "data_execucao_original": "2026-08-31",
         "data_execucao_ajustada": "sem alteração",
@@ -23767,7 +23735,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 554
+          "linha": 553
         },
         "data_execucao_original": "2026-09-14",
         "data_execucao_ajustada": "sem alteração",
@@ -23799,7 +23767,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 555
+          "linha": 554
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -23831,7 +23799,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 556
+          "linha": 555
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -23863,7 +23831,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 557
+          "linha": 556
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -23895,7 +23863,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 558
+          "linha": 557
         },
         "data_execucao_original": "2026-11-30",
         "data_execucao_ajustada": "sem alteração",
@@ -23927,7 +23895,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 559
+          "linha": 558
         },
         "data_execucao_original": "2026-09-24",
         "data_execucao_ajustada": "sem alteração",
@@ -23959,7 +23927,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 560
+          "linha": 559
         },
         "data_execucao_original": "2026-10-02",
         "data_execucao_ajustada": "sem alteração",
@@ -23991,7 +23959,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 561
+          "linha": 560
         },
         "data_execucao_original": "2026-11-09",
         "data_execucao_ajustada": "sem alteração",
@@ -24023,7 +23991,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 562
+          "linha": 561
         },
         "data_execucao_original": "2026-05-27",
         "data_execucao_ajustada": "2026-05-05",
@@ -24055,7 +24023,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 563
+          "linha": 562
         },
         "data_execucao_original": "2026-06-24",
         "data_execucao_ajustada": "2026-03-16",
@@ -24087,7 +24055,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 564
+          "linha": 563
         },
         "data_execucao_original": "2026-07-13",
         "data_execucao_ajustada": "2026-04-17",
@@ -24119,7 +24087,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 565
+          "linha": 564
         },
         "data_execucao_original": "2026-08-03",
         "data_execucao_ajustada": "sem alteração",
@@ -24151,7 +24119,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 567
+          "linha": 566
         },
         "data_execucao_original": "2026-09-14",
         "data_execucao_ajustada": "sem alteração",
@@ -24183,7 +24151,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 568
+          "linha": 567
         },
         "data_execucao_original": "2026-09-28",
         "data_execucao_ajustada": "sem alteração",
@@ -24215,7 +24183,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 570
+          "linha": 569
         },
         "data_execucao_original": "2026-09-14",
         "data_execucao_ajustada": "sem alteração",
@@ -24247,9 +24215,41 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 571
+          "linha": 570
         },
         "data_execucao_original": "2026-10-07",
+        "data_execucao_ajustada": "sem alteração",
+        "execucao_foi_ajustada": false
+      },
+      {
+        "id": "816909",
+        "proposta": "0757039/2026",
+        "cnpj": "07913487000142",
+        "razao_social": "RECAP AGRICOLA LTDA",
+        "cliente": "RECAP AGRICOLA",
+        "unidade": "Escola SENAI de Itumbiara",
+        "produto": "NOVO B+P MANUFATURA ENXUTA",
+        "status": "Aceito/Em execução",
+        "porte": "Pequeno Porte",
+        "data_aceitacao": "2026-07-22",
+        "data_negociacao": "2026-07-17",
+        "data_execucao": "2026-10-15",
+        "data_conclusao": "",
+        "data_encerramento": "",
+        "data_cancelamento": "",
+        "consultor": "GISELLY SILVA CARDOSO CARVALHO",
+        "data_inicio_prevista": "2026-07-23",
+        "data_conclusao_prevista": "2026-11-30",
+        "horas_previstas": "106",
+        "horas_apropriadas": "12",
+        "mes": 7,
+        "ano_ciclo": 2026,
+        "fallback_mentoria": "Sem registro / Pendente",
+        "referencia_fonte": {
+          "aba": "Atendimentos",
+          "linha": 571
+        },
+        "data_execucao_original": "2026-10-15",
         "data_execucao_ajustada": "sem alteração",
         "execucao_foi_ajustada": false
       },
@@ -25803,13 +25803,13 @@
         "data_negociacao": "2026-07-16",
         "data_execucao": "2026-08-31",
         "data_conclusao": "",
-        "data_encerramento": "",
+        "data_encerramento": "2026-12-03",
         "data_cancelamento": "",
         "consultor": "EVERTON FLEURY VICTORINO VALLE",
         "data_inicio_prevista": "2026-07-29",
         "data_conclusao_prevista": "2026-11-30",
         "horas_previstas": "76",
-        "horas_apropriadas": "17",
+        "horas_apropriadas": "76",
         "mes": 7,
         "ano_ciclo": 2026,
         "fallback_mentoria": "Sem registro / Pendente",
@@ -36990,6 +36990,38 @@
         "execucao_foi_ajustada": true
       },
       {
+        "id": "851063",
+        "proposta": "1162004/2026",
+        "cnpj": "05920042000164",
+        "razao_social": "DOCES KREMOLAT LTDA",
+        "cliente": "DOCES KREMOLAT",
+        "unidade": "IST Automação GO",
+        "produto": "NOVO B+P EFICIÊNCIA ENERGÉTICA",
+        "status": "Aceito/Contratado",
+        "porte": "Micro Empresa",
+        "data_aceitacao": "2026-11-27",
+        "data_negociacao": "2026-11-27",
+        "data_execucao": "",
+        "data_conclusao": "",
+        "data_encerramento": "",
+        "data_cancelamento": "",
+        "consultor": "",
+        "data_inicio_prevista": "2026-12-02",
+        "data_conclusao_prevista": "2027-04-30",
+        "horas_previstas": "76",
+        "horas_apropriadas": "0",
+        "mes": 11,
+        "ano_ciclo": 2026,
+        "fallback_mentoria": "Sem registro / Pendente",
+        "referencia_fonte": {
+          "aba": "Atendimentos",
+          "linha": 983
+        },
+        "data_execucao_original": "",
+        "data_execucao_ajustada": "sem alteração",
+        "execucao_foi_ajustada": false
+      },
+      {
         "id": "750225",
         "proposta": "0250242/2026",
         "cnpj": "39876710000115",
@@ -37015,11 +37047,43 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 983
+          "linha": 984
         },
         "data_execucao_original": "2026-06-26",
         "data_execucao_ajustada": "2026-02-13",
         "execucao_foi_ajustada": true
+      },
+      {
+        "id": "851062",
+        "proposta": "1161572/2026",
+        "cnpj": "02234417000144",
+        "razao_social": "CARBOQUIMA PRODUTOS QUIMICOS LTDA",
+        "cliente": "CARBOX Z",
+        "unidade": "IST Automação GO",
+        "produto": "NOVO B+P EFICIÊNCIA ENERGÉTICA",
+        "status": "Aceito/Contratado",
+        "porte": "Pequeno Porte",
+        "data_aceitacao": "2026-11-30",
+        "data_negociacao": "2026-11-19",
+        "data_execucao": "",
+        "data_conclusao": "",
+        "data_encerramento": "",
+        "data_cancelamento": "",
+        "consultor": "",
+        "data_inicio_prevista": "2026-12-01",
+        "data_conclusao_prevista": "2027-04-30",
+        "horas_previstas": "106",
+        "horas_apropriadas": "0",
+        "mes": 11,
+        "ano_ciclo": 2026,
+        "fallback_mentoria": "Sem registro / Pendente",
+        "referencia_fonte": {
+          "aba": "Atendimentos",
+          "linha": 985
+        },
+        "data_execucao_original": "",
+        "data_execucao_ajustada": "sem alteração",
+        "execucao_foi_ajustada": false
       },
       {
         "id": "822263",
@@ -37047,9 +37111,41 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 984
+          "linha": 986
         },
         "data_execucao_original": "2026-10-16",
+        "data_execucao_ajustada": "sem alteração",
+        "execucao_foi_ajustada": false
+      },
+      {
+        "id": "851057",
+        "proposta": "1161629/2026",
+        "cnpj": "37238401000194",
+        "razao_social": "CADCORTE CORTE DE TECIDOS LTDA",
+        "cliente": "CADCORTE CORTE DE TECIDOS",
+        "unidade": "IST Automação GO",
+        "produto": "NOVO B+P EFICIÊNCIA ENERGÉTICA",
+        "status": "Aceito/Contratado",
+        "porte": "Micro Empresa",
+        "data_aceitacao": "2026-11-23",
+        "data_negociacao": "2026-11-23",
+        "data_execucao": "",
+        "data_conclusao": "",
+        "data_encerramento": "",
+        "data_cancelamento": "",
+        "consultor": "",
+        "data_inicio_prevista": "2026-12-01",
+        "data_conclusao_prevista": "2027-04-30",
+        "horas_previstas": "76",
+        "horas_apropriadas": "0",
+        "mes": 11,
+        "ano_ciclo": 2026,
+        "fallback_mentoria": "Sem registro / Pendente",
+        "referencia_fonte": {
+          "aba": "Atendimentos",
+          "linha": 987
+        },
+        "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
         "execucao_foi_ajustada": false
       },
@@ -37079,7 +37175,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 985
+          "linha": 988
         },
         "data_execucao_original": "2026-04-30",
         "data_execucao_ajustada": "sem alteração",
@@ -37111,7 +37207,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 986
+          "linha": 989
         },
         "data_execucao_original": "2026-04-30",
         "data_execucao_ajustada": "sem alteração",
@@ -37143,7 +37239,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 987
+          "linha": 990
         },
         "data_execucao_original": "2026-07-23",
         "data_execucao_ajustada": "sem alteração",
@@ -37175,7 +37271,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 988
+          "linha": 991
         },
         "data_execucao_original": "2026-07-23",
         "data_execucao_ajustada": "2026-06-25",
@@ -37207,7 +37303,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 989
+          "linha": 992
         },
         "data_execucao_original": "2026-06-19",
         "data_execucao_ajustada": "sem alteração",
@@ -37239,7 +37335,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 990
+          "linha": 993
         },
         "data_execucao_original": "2026-09-25",
         "data_execucao_ajustada": "sem alteração",
@@ -37261,7 +37357,7 @@
         "data_conclusao": "",
         "data_encerramento": "2026-12-01",
         "data_cancelamento": "",
-        "consultor": "CLAUDIO ANTONIO DE SOUZA FILHO",
+        "consultor": "CLAUDIO ANTONIO DE SOUZA FILHO; PAULO TAKAO OKIGAMI",
         "data_inicio_prevista": "2026-08-21",
         "data_conclusao_prevista": "2026-12-30",
         "horas_previstas": "106",
@@ -37271,7 +37367,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 991
+          "linha": 994
         },
         "data_execucao_original": "2026-08-27",
         "data_execucao_ajustada": "2026-09-25",
@@ -37293,7 +37389,7 @@
         "data_conclusao": "",
         "data_encerramento": "2026-11-13",
         "data_cancelamento": "",
-        "consultor": "CLAUDIO ANTONIO DE SOUZA FILHO",
+        "consultor": "CLAUDIO ANTONIO DE SOUZA FILHO; PAULO TAKAO OKIGAMI",
         "data_inicio_prevista": "2026-08-12",
         "data_conclusao_prevista": "2026-12-30",
         "horas_previstas": "76",
@@ -37303,7 +37399,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 992
+          "linha": 995
         },
         "data_execucao_original": "2026-08-27",
         "data_execucao_ajustada": "2026-09-25",
@@ -37335,7 +37431,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 994
+          "linha": 997
         },
         "data_execucao_original": "2026-10-26",
         "data_execucao_ajustada": "sem alteração",
@@ -37367,7 +37463,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 995
+          "linha": 998
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -37399,7 +37495,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 996
+          "linha": 999
         },
         "data_execucao_original": "2026-08-13",
         "data_execucao_ajustada": "sem alteração",
@@ -37431,7 +37527,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 997
+          "linha": 1000
         },
         "data_execucao_original": "2026-08-27",
         "data_execucao_ajustada": "sem alteração",
@@ -37463,7 +37559,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 998
+          "linha": 1001
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -37495,7 +37591,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 999
+          "linha": 1002
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -37527,7 +37623,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1000
+          "linha": 1003
         },
         "data_execucao_original": "2024-06-24",
         "data_execucao_ajustada": "sem alteração",
@@ -37559,7 +37655,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1001
+          "linha": 1004
         },
         "data_execucao_original": "2024-04-26",
         "data_execucao_ajustada": "sem alteração",
@@ -37591,7 +37687,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1002
+          "linha": 1005
         },
         "data_execucao_original": "2026-01-20",
         "data_execucao_ajustada": "sem alteração",
@@ -37623,7 +37719,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1003
+          "linha": 1006
         },
         "data_execucao_original": "2025-10-01",
         "data_execucao_ajustada": "sem alteração",
@@ -37655,7 +37751,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1004
+          "linha": 1007
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -37687,7 +37783,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1007
+          "linha": 1010
         },
         "data_execucao_original": "2024-04-26",
         "data_execucao_ajustada": "sem alteração",
@@ -37719,7 +37815,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1009
+          "linha": 1012
         },
         "data_execucao_original": "2024-06-24",
         "data_execucao_ajustada": "sem alteração",
@@ -37751,7 +37847,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1010
+          "linha": 1013
         },
         "data_execucao_original": "2024-04-26",
         "data_execucao_ajustada": "sem alteração",
@@ -37783,7 +37879,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1011
+          "linha": 1014
         },
         "data_execucao_original": "2024-04-26",
         "data_execucao_ajustada": "sem alteração",
@@ -37815,7 +37911,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1012
+          "linha": 1015
         },
         "data_execucao_original": "2024-04-26",
         "data_execucao_ajustada": "sem alteração",
@@ -37847,7 +37943,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1013
+          "linha": 1016
         },
         "data_execucao_original": "2024-04-26",
         "data_execucao_ajustada": "sem alteração",
@@ -37879,7 +37975,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1014
+          "linha": 1017
         },
         "data_execucao_original": "2024-06-24",
         "data_execucao_ajustada": "sem alteração",
@@ -37911,7 +38007,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1015
+          "linha": 1018
         },
         "data_execucao_original": "2024-05-27",
         "data_execucao_ajustada": "sem alteração",
@@ -37943,7 +38039,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1016
+          "linha": 1019
         },
         "data_execucao_original": "2024-06-24",
         "data_execucao_ajustada": "sem alteração",
@@ -37975,7 +38071,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1017
+          "linha": 1020
         },
         "data_execucao_original": "2024-07-23",
         "data_execucao_ajustada": "sem alteração",
@@ -38007,7 +38103,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1018
+          "linha": 1021
         },
         "data_execucao_original": "2024-04-26",
         "data_execucao_ajustada": "sem alteração",
@@ -38039,7 +38135,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1019
+          "linha": 1022
         },
         "data_execucao_original": "2024-09-26",
         "data_execucao_ajustada": "sem alteração",
@@ -38071,7 +38167,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1021
+          "linha": 1024
         },
         "data_execucao_original": "2024-09-27",
         "data_execucao_ajustada": "sem alteração",
@@ -38103,7 +38199,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1023
+          "linha": 1026
         },
         "data_execucao_original": "2024-09-27",
         "data_execucao_ajustada": "sem alteração",
@@ -38135,7 +38231,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1024
+          "linha": 1027
         },
         "data_execucao_original": "2024-09-30",
         "data_execucao_ajustada": "sem alteração",
@@ -38167,7 +38263,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1025
+          "linha": 1028
         },
         "data_execucao_original": "2024-09-27",
         "data_execucao_ajustada": "sem alteração",
@@ -38199,7 +38295,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1027
+          "linha": 1030
         },
         "data_execucao_original": "2024-11-26",
         "data_execucao_ajustada": "sem alteração",
@@ -38231,7 +38327,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1028
+          "linha": 1031
         },
         "data_execucao_original": "2025-01-27",
         "data_execucao_ajustada": "sem alteração",
@@ -38263,7 +38359,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1029
+          "linha": 1032
         },
         "data_execucao_original": "2025-08-12",
         "data_execucao_ajustada": "sem alteração",
@@ -38295,7 +38391,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1030
+          "linha": 1033
         },
         "data_execucao_original": "2024-08-26",
         "data_execucao_ajustada": "sem alteração",
@@ -38327,7 +38423,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1031
+          "linha": 1034
         },
         "data_execucao_original": "2025-03-25",
         "data_execucao_ajustada": "sem alteração",
@@ -38359,7 +38455,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1032
+          "linha": 1035
         },
         "data_execucao_original": "2025-01-27",
         "data_execucao_ajustada": "sem alteração",
@@ -38391,7 +38487,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1033
+          "linha": 1036
         },
         "data_execucao_original": "2025-03-25",
         "data_execucao_ajustada": "sem alteração",
@@ -38423,7 +38519,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1034
+          "linha": 1037
         },
         "data_execucao_original": "2025-06-10",
         "data_execucao_ajustada": "sem alteração",
@@ -38455,7 +38551,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1035
+          "linha": 1038
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -38487,7 +38583,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1036
+          "linha": 1039
         },
         "data_execucao_original": "2025-01-27",
         "data_execucao_ajustada": "sem alteração",
@@ -38519,7 +38615,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1037
+          "linha": 1040
         },
         "data_execucao_original": "2025-01-27",
         "data_execucao_ajustada": "sem alteração",
@@ -38551,7 +38647,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1038
+          "linha": 1041
         },
         "data_execucao_original": "2025-03-25",
         "data_execucao_ajustada": "sem alteração",
@@ -38583,7 +38679,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1039
+          "linha": 1042
         },
         "data_execucao_original": "2025-03-25",
         "data_execucao_ajustada": "sem alteração",
@@ -38615,7 +38711,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1040
+          "linha": 1043
         },
         "data_execucao_original": "2025-02-18",
         "data_execucao_ajustada": "sem alteração",
@@ -38647,7 +38743,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1041
+          "linha": 1044
         },
         "data_execucao_original": "2025-02-27",
         "data_execucao_ajustada": "sem alteração",
@@ -38679,7 +38775,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1042
+          "linha": 1045
         },
         "data_execucao_original": "2025-07-04",
         "data_execucao_ajustada": "sem alteração",
@@ -38711,7 +38807,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1043
+          "linha": 1046
         },
         "data_execucao_original": "2025-03-25",
         "data_execucao_ajustada": "sem alteração",
@@ -38743,7 +38839,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1044
+          "linha": 1047
         },
         "data_execucao_original": "2025-07-04",
         "data_execucao_ajustada": "sem alteração",
@@ -38775,7 +38871,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1045
+          "linha": 1048
         },
         "data_execucao_original": "2025-06-10",
         "data_execucao_ajustada": "sem alteração",
@@ -38807,7 +38903,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1046
+          "linha": 1049
         },
         "data_execucao_original": "2025-06-10",
         "data_execucao_ajustada": "sem alteração",
@@ -38839,7 +38935,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1047
+          "linha": 1050
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -38871,7 +38967,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1048
+          "linha": 1051
         },
         "data_execucao_original": "2025-03-25",
         "data_execucao_ajustada": "sem alteração",
@@ -38903,7 +38999,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1087
+          "linha": 1090
         },
         "data_execucao_original": "2026-09-30",
         "data_execucao_ajustada": "sem alteração",
@@ -38935,7 +39031,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1088
+          "linha": 1091
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -38967,7 +39063,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1089
+          "linha": 1092
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -38999,7 +39095,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1090
+          "linha": 1093
         },
         "data_execucao_original": "2026-10-02",
         "data_execucao_ajustada": "sem alteração",
@@ -39031,7 +39127,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1091
+          "linha": 1094
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -39063,7 +39159,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1092
+          "linha": 1095
         },
         "data_execucao_original": "2026-09-10",
         "data_execucao_ajustada": "sem alteração",
@@ -39095,7 +39191,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1093
+          "linha": 1096
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -39127,7 +39223,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1094
+          "linha": 1097
         },
         "data_execucao_original": "2026-11-18",
         "data_execucao_ajustada": "sem alteração",
@@ -39159,7 +39255,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1095
+          "linha": 1098
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -39191,7 +39287,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1097
+          "linha": 1100
         },
         "data_execucao_original": "2026-11-18",
         "data_execucao_ajustada": "sem alteração",
@@ -39223,7 +39319,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1098
+          "linha": 1101
         },
         "data_execucao_original": "2026-11-18",
         "data_execucao_ajustada": "sem alteração",
@@ -39255,7 +39351,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1099
+          "linha": 1102
         },
         "data_execucao_original": "2026-11-17",
         "data_execucao_ajustada": "sem alteração",
@@ -39287,7 +39383,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1100
+          "linha": 1103
         },
         "data_execucao_original": "2026-07-14",
         "data_execucao_ajustada": "2026-06-01",
@@ -39319,7 +39415,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1101
+          "linha": 1104
         },
         "data_execucao_original": "2026-11-04",
         "data_execucao_ajustada": "sem alteração",
@@ -39351,7 +39447,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1102
+          "linha": 1105
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -39383,7 +39479,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1103
+          "linha": 1106
         },
         "data_execucao_original": "2026-10-06",
         "data_execucao_ajustada": "sem alteração",
@@ -39415,7 +39511,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1104
+          "linha": 1107
         },
         "data_execucao_original": "2026-10-06",
         "data_execucao_ajustada": "sem alteração",
@@ -39447,7 +39543,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1105
+          "linha": 1108
         },
         "data_execucao_original": "2026-10-02",
         "data_execucao_ajustada": "sem alteração",
@@ -39479,7 +39575,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1106
+          "linha": 1109
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -39511,7 +39607,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1107
+          "linha": 1110
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -39543,7 +39639,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1108
+          "linha": 1111
         },
         "data_execucao_original": "2026-11-17",
         "data_execucao_ajustada": "sem alteração",
@@ -39575,7 +39671,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1109
+          "linha": 1112
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -39607,7 +39703,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1110
+          "linha": 1113
         },
         "data_execucao_original": "2026-07-15",
         "data_execucao_ajustada": "2026-06-01",
@@ -39639,7 +39735,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1111
+          "linha": 1114
         },
         "data_execucao_original": "2026-10-02",
         "data_execucao_ajustada": "sem alteração",
@@ -39671,7 +39767,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1112
+          "linha": 1115
         },
         "data_execucao_original": "2026-10-16",
         "data_execucao_ajustada": "sem alteração",
@@ -39703,7 +39799,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1113
+          "linha": 1116
         },
         "data_execucao_original": "2026-07-02",
         "data_execucao_ajustada": "2026-06-09",
@@ -39735,7 +39831,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1114
+          "linha": 1117
         },
         "data_execucao_original": "2026-11-17",
         "data_execucao_ajustada": "sem alteração",
@@ -39767,7 +39863,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1115
+          "linha": 1118
         },
         "data_execucao_original": "2026-11-11",
         "data_execucao_ajustada": "sem alteração",
@@ -39799,7 +39895,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1116
+          "linha": 1119
         },
         "data_execucao_original": "2026-07-01",
         "data_execucao_ajustada": "2026-06-01",
@@ -39831,7 +39927,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1117
+          "linha": 1120
         },
         "data_execucao_original": "2026-11-18",
         "data_execucao_ajustada": "sem alteração",
@@ -39863,7 +39959,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1118
+          "linha": 1121
         },
         "data_execucao_original": "2026-11-11",
         "data_execucao_ajustada": "sem alteração",
@@ -39895,7 +39991,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1119
+          "linha": 1122
         },
         "data_execucao_original": "2026-11-11",
         "data_execucao_ajustada": "sem alteração",
@@ -39927,7 +40023,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1120
+          "linha": 1123
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -39959,7 +40055,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1121
+          "linha": 1124
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -39991,7 +40087,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1122
+          "linha": 1125
         },
         "data_execucao_original": "2024-12-04",
         "data_execucao_ajustada": "sem alteração",
@@ -40023,7 +40119,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1123
+          "linha": 1126
         },
         "data_execucao_original": "2024-11-25",
         "data_execucao_ajustada": "sem alteração",
@@ -40055,7 +40151,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1124
+          "linha": 1127
         },
         "data_execucao_original": "2025-09-17",
         "data_execucao_ajustada": "sem alteração",
@@ -40087,7 +40183,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1125
+          "linha": 1128
         },
         "data_execucao_original": "2025-09-17",
         "data_execucao_ajustada": "sem alteração",
@@ -40119,7 +40215,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1126
+          "linha": 1129
         },
         "data_execucao_original": "2025-09-17",
         "data_execucao_ajustada": "sem alteração",
@@ -40151,7 +40247,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1127
+          "linha": 1130
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -40183,7 +40279,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1128
+          "linha": 1131
         },
         "data_execucao_original": "2025-09-17",
         "data_execucao_ajustada": "sem alteração",
@@ -40215,7 +40311,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1129
+          "linha": 1132
         },
         "data_execucao_original": "2026-11-11",
         "data_execucao_ajustada": "sem alteração",
@@ -40247,7 +40343,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1130
+          "linha": 1133
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -40279,7 +40375,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1131
+          "linha": 1134
         },
         "data_execucao_original": "2026-05-04",
         "data_execucao_ajustada": "2026-03-31",
@@ -40311,7 +40407,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1132
+          "linha": 1135
         },
         "data_execucao_original": "2026-05-18",
         "data_execucao_ajustada": "2026-03-31",
@@ -40343,7 +40439,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1133
+          "linha": 1136
         },
         "data_execucao_original": "2026-05-04",
         "data_execucao_ajustada": "2026-04-08",
@@ -40375,7 +40471,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1134
+          "linha": 1137
         },
         "data_execucao_original": "2026-10-09",
         "data_execucao_ajustada": "sem alteração",
@@ -40407,7 +40503,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1135
+          "linha": 1138
         },
         "data_execucao_original": "2026-09-18",
         "data_execucao_ajustada": "sem alteração",
@@ -40439,7 +40535,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1136
+          "linha": 1139
         },
         "data_execucao_original": "2026-11-09",
         "data_execucao_ajustada": "sem alteração",
@@ -40471,7 +40567,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1137
+          "linha": 1140
         },
         "data_execucao_original": "2026-11-11",
         "data_execucao_ajustada": "sem alteração",
@@ -40503,7 +40599,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1138
+          "linha": 1141
         },
         "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
@@ -40535,9 +40631,41 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1139
+          "linha": 1142
         },
         "data_execucao_original": "2026-09-18",
+        "data_execucao_ajustada": "sem alteração",
+        "execucao_foi_ajustada": false
+      },
+      {
+        "id": "851058",
+        "proposta": "1161419/2026",
+        "cnpj": "69404329000114",
+        "razao_social": "BLOC FORTE ARTEFATOS DE CIMENTO LTDA",
+        "cliente": "BLOC FORTE",
+        "unidade": "Escola SESI SENAI Jardim Colorado",
+        "produto": "NOVO B+P MANUFATURA ENXUTA",
+        "status": "Aceito/Contratado",
+        "porte": "Pequeno Porte",
+        "data_aceitacao": "2026-11-19",
+        "data_negociacao": "2026-11-16",
+        "data_execucao": "",
+        "data_conclusao": "",
+        "data_encerramento": "",
+        "data_cancelamento": "",
+        "consultor": "",
+        "data_inicio_prevista": "2026-12-01",
+        "data_conclusao_prevista": "2027-04-30",
+        "horas_previstas": "106",
+        "horas_apropriadas": "0",
+        "mes": 11,
+        "ano_ciclo": 2026,
+        "fallback_mentoria": "Sem registro / Pendente",
+        "referencia_fonte": {
+          "aba": "Atendimentos",
+          "linha": 1143
+        },
+        "data_execucao_original": "",
         "data_execucao_ajustada": "sem alteração",
         "execucao_foi_ajustada": false
       },
@@ -40567,7 +40695,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1140
+          "linha": 1144
         },
         "data_execucao_original": "2026-05-04",
         "data_execucao_ajustada": "2026-04-07",
@@ -40599,7 +40727,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1141
+          "linha": 1145
         },
         "data_execucao_original": "2026-11-11",
         "data_execucao_ajustada": "sem alteração",
@@ -40631,7 +40759,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1142
+          "linha": 1146
         },
         "data_execucao_original": "2024-12-11",
         "data_execucao_ajustada": "sem alteração",
@@ -40663,7 +40791,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1143
+          "linha": 1147
         },
         "data_execucao_original": "2024-12-10",
         "data_execucao_ajustada": "sem alteração",
@@ -40695,7 +40823,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1144
+          "linha": 1148
         },
         "data_execucao_original": "2025-04-30",
         "data_execucao_ajustada": "sem alteração",
@@ -40727,7 +40855,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1145
+          "linha": 1149
         },
         "data_execucao_original": "2025-05-29",
         "data_execucao_ajustada": "sem alteração",
@@ -40759,7 +40887,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1146
+          "linha": 1150
         },
         "data_execucao_original": "2025-06-26",
         "data_execucao_ajustada": "sem alteração",
@@ -40791,7 +40919,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1147
+          "linha": 1151
         },
         "data_execucao_original": "2024-12-10",
         "data_execucao_ajustada": "Sem data no SGT",
@@ -40823,7 +40951,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1148
+          "linha": 1152
         },
         "data_execucao_original": "2024-12-11",
         "data_execucao_ajustada": "Sem data no SGT",
@@ -40855,7 +40983,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1149
+          "linha": 1153
         },
         "data_execucao_original": "2025-05-16",
         "data_execucao_ajustada": "sem alteração",
@@ -53907,7 +54035,7 @@
         "id": 19860,
         "cnpj": "02234417000144",
         "razao_social": "CARBOQUIMA PRODUTOS QUIMICOS LTDA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "LEANDRA PEREIRA DA SILVA",
         "mentor_primeiro_nome": "Leandra",
         "alunos": 4,
@@ -54012,7 +54140,7 @@
         "id": 19897,
         "cnpj": "40001867000186",
         "razao_social": "A&A QUIMICA INDUSTRIAL LTDA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "LEANDRA PEREIRA DA SILVA",
         "mentor_primeiro_nome": "Leandra",
         "alunos": 3,
@@ -54411,7 +54539,7 @@
         "id": 20629,
         "cnpj": "13070843000106",
         "razao_social": "SAVHAC COMERCIO E INDUSTRIA DE ALIMENTOS LTDA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "DIANINY DE CASSIA SOUSA MENDES",
         "mentor_primeiro_nome": "Dianiny",
         "alunos": 3,
@@ -54453,7 +54581,7 @@
         "id": 20719,
         "cnpj": "36428919000128",
         "razao_social": "SERRA DO BALSAMO LTDA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "DIANINY DE CASSIA SOUSA MENDES",
         "mentor_primeiro_nome": "Dianiny",
         "alunos": 5,
@@ -54474,7 +54602,7 @@
         "id": 20871,
         "cnpj": "01206363000140",
         "razao_social": "BELVEDERE PRODUTOS NATURAIS LTDA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "DIANINY DE CASSIA SOUSA MENDES",
         "mentor_primeiro_nome": "Dianiny",
         "alunos": 3,
@@ -54516,7 +54644,7 @@
         "id": 20909,
         "cnpj": "49428787000186",
         "razao_social": "MJF BISTRO LTDA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "DIANINY DE CASSIA SOUSA MENDES",
         "mentor_primeiro_nome": "Dianiny",
         "alunos": 3,
@@ -54894,7 +55022,7 @@
         "id": 21717,
         "cnpj": "19055596000155",
         "razao_social": "ML PRODUTOS ALIMENTICIOS LTDA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "DIANINY DE CASSIA SOUSA MENDES",
         "mentor_primeiro_nome": "Dianiny",
         "alunos": 6,
@@ -56068,7 +56196,7 @@
         "id": 22960,
         "cnpj": "18499337000150",
         "razao_social": "JDS POLPAS INDUSTRIA E COMERCIO LTDA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "Wellington De Souza Borges Júnior",
         "mentor_primeiro_nome": "Wellington",
         "alunos": 5,
@@ -56961,7 +57089,7 @@
         "id": 24283,
         "cnpj": "09312247000118",
         "razao_social": "PAULO D. DA PAZ SILVA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "DIANINY DE CASSIA SOUSA MENDES",
         "mentor_primeiro_nome": "Dianiny",
         "alunos": 4,
@@ -60446,7 +60574,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 513
+          "linha": 512
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2026-08-31"
@@ -60477,7 +60605,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 548
+          "linha": 547
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2026-06-26"
@@ -60508,7 +60636,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 566
+          "linha": 565
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2026-08-13"
@@ -60539,7 +60667,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 569
+          "linha": 568
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2026-09-17"
@@ -60973,7 +61101,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 993
+          "linha": 996
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2026-09-03"
@@ -61004,7 +61132,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1005
+          "linha": 1008
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2024-09-26"
@@ -61035,7 +61163,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1006
+          "linha": 1009
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2024-11-26"
@@ -61066,7 +61194,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1008
+          "linha": 1011
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2024-11-26"
@@ -61097,7 +61225,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1020
+          "linha": 1023
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2024-09-26"
@@ -61128,7 +61256,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1022
+          "linha": 1025
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2024-09-27"
@@ -61159,7 +61287,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1026
+          "linha": 1029
         },
         "motivo_fora_recorte": "Porte fora de MPE: Demais",
         "data_execucao_original": "2024-11-26"
@@ -61190,7 +61318,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1049
+          "linha": 1052
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2025-05-29"
@@ -61221,7 +61349,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1050
+          "linha": 1053
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": ""
@@ -61252,7 +61380,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1051
+          "linha": 1054
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61283,7 +61411,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1052
+          "linha": 1055
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61314,7 +61442,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1053
+          "linha": 1056
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61345,7 +61473,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1054
+          "linha": 1057
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61376,7 +61504,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1055
+          "linha": 1058
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61407,7 +61535,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1056
+          "linha": 1059
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61438,7 +61566,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1057
+          "linha": 1060
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2025-09-29"
@@ -61469,7 +61597,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1058
+          "linha": 1061
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2026-02-28"
@@ -61494,13 +61622,13 @@
         "data_inicio_prevista": "2025-12-01",
         "data_conclusao_prevista": "2027-06-30",
         "horas_previstas": "3200",
-        "horas_apropriadas": "1080",
+        "horas_apropriadas": "1100",
         "mes": 11,
         "ano_ciclo": 2025,
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1059
+          "linha": 1062
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2026-05-28"
@@ -61521,17 +61649,17 @@
         "data_conclusao": "",
         "data_encerramento": "",
         "data_cancelamento": "",
-        "consultor": "FREDERICO JONAS DA SILVA BASTOS; HUGO RAMOS BARBOSA DE OLIVEIRA; VICTOR FIDELES FREITAS",
+        "consultor": "FREDERICO JONAS DA SILVA BASTOS; HUGO RAMOS BARBOSA DE OLIVEIRA; VICTOR FIDELES FREITAS; WASTERSON WLIBIO DE LIMA",
         "data_inicio_prevista": "2026-06-15",
         "data_conclusao_prevista": "2029-07-30",
         "horas_previstas": "2560",
-        "horas_apropriadas": "140",
+        "horas_apropriadas": "160",
         "mes": 6,
         "ano_ciclo": 2026,
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1060
+          "linha": 1063
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2026-08-28"
@@ -61562,7 +61690,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1061
+          "linha": 1064
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2026-09-25"
@@ -61587,13 +61715,13 @@
         "data_inicio_prevista": "2025-08-19",
         "data_conclusao_prevista": "2026-10-29",
         "horas_previstas": "8966",
-        "horas_apropriadas": "3801",
+        "horas_apropriadas": "3821",
         "mes": 8,
         "ano_ciclo": 2025,
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1062
+          "linha": 1065
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2025-09-29"
@@ -61624,7 +61752,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1063
+          "linha": 1066
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2026-02-28"
@@ -61655,7 +61783,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1064
+          "linha": 1067
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61686,7 +61814,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1065
+          "linha": 1068
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2026-09-25"
@@ -61717,7 +61845,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1066
+          "linha": 1069
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61748,7 +61876,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1067
+          "linha": 1070
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2026-07-30"
@@ -61779,7 +61907,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1068
+          "linha": 1071
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61810,7 +61938,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1069
+          "linha": 1072
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": ""
@@ -61841,7 +61969,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1070
+          "linha": 1073
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": ""
@@ -61866,13 +61994,13 @@
         "data_inicio_prevista": "2025-03-10",
         "data_conclusao_prevista": "2026-03-09",
         "horas_previstas": "12410",
-        "horas_apropriadas": "10549",
+        "horas_apropriadas": "10629",
         "mes": 2,
         "ano_ciclo": 2025,
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1071
+          "linha": 1074
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2025-04-29"
@@ -61903,7 +62031,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1072
+          "linha": 1075
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2025-09-29"
@@ -61934,7 +62062,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1073
+          "linha": 1076
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2025-09-29"
@@ -61965,7 +62093,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1074
+          "linha": 1077
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -61990,13 +62118,13 @@
         "data_inicio_prevista": "2025-03-13",
         "data_conclusao_prevista": "2028-12-31",
         "horas_previstas": "12410",
-        "horas_apropriadas": "9627",
+        "horas_apropriadas": "9667",
         "mes": 3,
         "ano_ciclo": 2025,
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1075
+          "linha": 1078
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2025-05-29"
@@ -62027,7 +62155,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1076
+          "linha": 1079
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": ""
@@ -62058,7 +62186,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1077
+          "linha": 1080
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": "2023-04-10"
@@ -62089,7 +62217,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1078
+          "linha": 1081
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": "2023-04-10"
@@ -62120,7 +62248,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1079
+          "linha": 1082
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": "2025-03-25"
@@ -62151,7 +62279,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1080
+          "linha": 1083
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": "2025-02-19"
@@ -62182,7 +62310,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1081
+          "linha": 1084
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": "2025-03-26"
@@ -62213,7 +62341,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1082
+          "linha": 1085
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": "2025-01-06"
@@ -62244,7 +62372,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1083
+          "linha": 1086
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": ""
@@ -62275,7 +62403,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1084
+          "linha": 1087
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -62306,7 +62434,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1085
+          "linha": 1088
         },
         "motivo_fora_recorte": "Produto fora do recorte",
         "data_execucao_original": ""
@@ -62337,7 +62465,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1086
+          "linha": 1089
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": ""
@@ -62368,7 +62496,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1096
+          "linha": 1099
         },
         "motivo_fora_recorte": "Porte contratação não informado",
         "data_execucao_original": ""
@@ -62399,7 +62527,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1150
+          "linha": 1154
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": "2026-04-27"
@@ -62430,7 +62558,7 @@
         "fallback_mentoria": "Sem registro / Pendente",
         "referencia_fonte": {
           "aba": "Atendimentos",
-          "linha": 1151
+          "linha": 1155
         },
         "motivo_fora_recorte": "Produto fora do recorte; Porte fora de MPE: Demais",
         "data_execucao_original": "2026-04-27"
