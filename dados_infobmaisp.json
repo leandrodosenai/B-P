@@ -2,7 +2,7 @@
   "schema": "brasil-mais-produtivo-infobmaisp",
   "version": 6,
   "integridade_versao": "2026-12-03.2",
-  "gerado_em": "2026-12-08T10:39:24.334Z",
+  "gerado_em": "2026-12-08T15:31:44.713Z",
   "origem": {
     "provedor": "Importação manual pelo gerador HTML",
     "pasta": "base_dados",
@@ -11,13 +11,13 @@
         "arquivo": "sgt.xlsx",
         "arquivo_padrao": "sgt.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-08T10:35:15.000Z"
+        "atualizado_em": "2026-12-08T15:29:57.000Z"
       },
       "lean": {
         "arquivo": "lean.xlsx",
         "arquivo_padrao": "lean.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-08T10:34:44.000Z"
+        "atualizado_em": "2026-12-08T15:26:08.285Z"
       },
       "dados_mentoria": {
         "arquivo": "dados_mentoria.xlsx",
@@ -29,7 +29,7 @@
         "arquivo": "sgt-completo.xlsx",
         "arquivo_padrao": "sgt-completo.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-08T10:36:13.000Z"
+        "atualizado_em": "2026-12-08T15:29:43.000Z"
       },
       "dex_confirmada": {
         "arquivo": "DEX-confirmada.xlsx",
@@ -74,21 +74,21 @@
   },
   "contagens": {
     "sgt": 1059,
-    "lean": 856,
+    "lean": 868,
     "dados_mentoria": 58,
     "planejamentos_resolvidos": 58,
     "sgt_fonte": 1059,
     "sgt_fora_recorte": 95,
     "sgt_operacionais": 1059,
-    "lean_fonte": 863,
-    "lean_operacionais": 856,
+    "lean_fonte": 875,
+    "lean_operacionais": 868,
     "planejamento_fonte": 66,
     "planejamentos_operacionais": 58,
-    "atendimentos_em_quarentena": 30,
-    "processos_lean_em_quarentena": 70,
-    "inconsistencias": 62,
-    "inconsistencias_sgt_lean": 62,
-    "mentorias_antes_execucao": 2,
+    "atendimentos_em_quarentena": 46,
+    "processos_lean_em_quarentena": 87,
+    "inconsistencias": 73,
+    "inconsistencias_sgt_lean": 73,
+    "mentorias_antes_execucao": 1,
     "execucoes_ajustadas": 111,
     "execucoes_ajustadas_fonte": 111,
     "lean_cancelados": 7,
@@ -105,13 +105,13 @@
     "dex_confirmada_aplicadas": 20,
     "dex_confirmada_divergentes": 7,
     "dex_confirmada_revisar": 1,
-    "lean_produto_nao_informado": 20,
+    "lean_produto_nao_informado": 32,
     "lean_multiplos_produtos": 3,
-    "mentorias_vinculadas": 804,
-    "vinculos_a_conferir": 30,
-    "atendimentos_com_inconsistencia": 30,
-    "vinculos_provisorios": 15,
-    "inconsistencias_publicadas": 62
+    "mentorias_vinculadas": 810,
+    "vinculos_a_conferir": 46,
+    "atendimentos_com_inconsistencia": 46,
+    "vinculos_provisorios": 20,
+    "inconsistencias_publicadas": 73
   },
   "dados": {
     "sgt": [],
@@ -6109,7 +6109,7 @@
         "id_sgt": "820764",
         "primeira_apropriacao": "2026-10-27",
         "ultima_apropriacao": "2026-11-30",
-        "horas_apropriadas": 48,
+        "horas_apropriadas": 47,
         "lancamentos": 5
       },
       {
@@ -24180,7 +24180,7 @@
         "data_inicio_prevista": "2026-08-12",
         "data_conclusao_prevista": "2026-12-30",
         "horas_previstas": "76",
-        "horas_apropriadas": "48",
+        "horas_apropriadas": "47",
         "mes": 8,
         "ano_ciclo": 2026,
         "fallback_mentoria": "Sem registro / Pendente",
@@ -52751,7 +52751,7 @@
         "mentor": "LEANDRA PEREIRA DA SILVA",
         "mentor_primeiro_nome": "Leandra",
         "alunos": 3,
-        "data_visita": "2026-04-13",
+        "data_visita": "2026-04-01",
         "setor_industrial": "Produção de artefatos estampados de metal",
         "produto": "NOVO B+P MANUFATURA ENXUTA",
         "produtos_detectados": [
@@ -53045,7 +53045,7 @@
         "mentor": "Sônia Nunes dos Santos Mendes",
         "mentor_primeiro_nome": "Sônia",
         "alunos": 5,
-        "data_visita": "2026-02-03",
+        "data_visita": "2026-03-03",
         "setor_industrial": "Confecção de peças do vestuário, exceto roupas íntimas e as confeccionadas sob medida",
         "produto": "NOVO B+P MANUFATURA ENXUTA",
         "produtos_detectados": [
@@ -53318,7 +53318,7 @@
         "mentor": "Sônia Nunes dos Santos Mendes",
         "mentor_primeiro_nome": "Sônia",
         "alunos": 6,
-        "data_visita": "2026-03-03",
+        "data_visita": "2026-03-17",
         "setor_industrial": "Confecção de roupas íntimas",
         "produto": "NOVO B+P MANUFATURA ENXUTA",
         "produtos_detectados": [
@@ -59110,6 +59110,234 @@
         "referencia_fonte": {
           "aba": "Processos",
           "linha": 864
+        }
+      },
+      {
+        "id": 25524,
+        "cnpj": "23172967000156",
+        "razao_social": "ARTE PAO CAFE",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-11-10",
+        "setor_industrial": "Fabricação de produtos de padaria e confeitaria com predominância de produção própria",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 865
+        }
+      },
+      {
+        "id": 25525,
+        "cnpj": "13089757000145",
+        "razao_social": "CASA DO ESPETO LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-10-14",
+        "setor_industrial": "Fabricação de produtos de carne",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 866
+        }
+      },
+      {
+        "id": 25526,
+        "cnpj": "08950019000372",
+        "razao_social": "IRANILDA JESUS RIBEIRO SILVA LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-11-05",
+        "setor_industrial": "Fabricação de sorvetes e outros gelados comestíveis",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 867
+        }
+      },
+      {
+        "id": 25527,
+        "cnpj": "38245382000196",
+        "razao_social": "JEOMAQ TELAS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-11-17",
+        "setor_industrial": "Produção de artefatos estampados de metal",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 868
+        }
+      },
+      {
+        "id": 25528,
+        "cnpj": "42477452000109",
+        "razao_social": "RIO VERDE MOVEIS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-11-12",
+        "setor_industrial": "Serviços de montagem de móveis de qualquer material",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 869
+        }
+      },
+      {
+        "id": 25529,
+        "cnpj": "19620691000154",
+        "razao_social": "LEANDRO GONCALVES TRINDADE",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-10-16",
+        "setor_industrial": "Impressão de material para outros usos",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 870
+        }
+      },
+      {
+        "id": 25530,
+        "cnpj": "58134275000106",
+        "razao_social": "OCK BURGER",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-10-22",
+        "setor_industrial": "Fabricação de produtos de padaria e confeitaria com predominância de produção própria",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 871
+        }
+      },
+      {
+        "id": 25531,
+        "cnpj": "42306791000122",
+        "razao_social": "BRUNA MAIARA FERREIRA",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-11-20",
+        "setor_industrial": "Fabricação de conservas de frutas",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 872
+        }
+      },
+      {
+        "id": 25532,
+        "cnpj": "02003591000348",
+        "razao_social": "CENTRO COMERCIAL CONQUISTA LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-10-01",
+        "setor_industrial": "Fabricação de produtos de carne",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 873
+        }
+      },
+      {
+        "id": 25533,
+        "cnpj": "31248525000174",
+        "razao_social": "MANJERICAO MASSAS FINAS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-10-02",
+        "setor_industrial": "Fabricação de massas alimentícias",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 874
+        }
+      },
+      {
+        "id": 25534,
+        "cnpj": "24567617000151",
+        "razao_social": "TOTAL ACO SERVICOS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-11-03",
+        "setor_industrial": "Serviços de usinagem, torneiria e solda",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 875
+        }
+      },
+      {
+        "id": 25535,
+        "cnpj": "60707547000153",
+        "razao_social": "PACHECO PANIFICADORA",
+        "status": "Em preenchimento",
+        "mentor": "Leandro Cesar Terossi",
+        "mentor_primeiro_nome": "Leandro",
+        "alunos": 0,
+        "data_visita": "2026-10-12",
+        "setor_industrial": "Fabricação de produtos de padaria e confeitaria com predominância de produção própria",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Unidade Integrada SESI SENAI Rio Verde",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 876
         }
       }
     ],
