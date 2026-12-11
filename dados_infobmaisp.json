@@ -2,7 +2,7 @@
   "schema": "brasil-mais-produtivo-infobmaisp",
   "version": 6,
   "integridade_versao": "2026-12-03.2",
-  "gerado_em": "2026-12-10T19:47:22.661Z",
+  "gerado_em": "2026-12-11T10:07:43.849Z",
   "origem": {
     "provedor": "Importação manual pelo gerador HTML",
     "pasta": "base_dados",
@@ -11,13 +11,13 @@
         "arquivo": "sgt.xlsx",
         "arquivo_padrao": "sgt.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-10T19:30:29.000Z"
+        "atualizado_em": "2026-12-11T10:06:38.000Z"
       },
       "lean": {
         "arquivo": "lean.xlsx",
         "arquivo_padrao": "lean.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-10T19:43:17.166Z"
+        "atualizado_em": "2026-12-11T10:05:26.239Z"
       },
       "dados_mentoria": {
         "arquivo": "dados_mentoria.xlsx",
@@ -29,7 +29,7 @@
         "arquivo": "sgt-completo.xlsx",
         "arquivo_padrao": "sgt-completo.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-10T19:30:18.914Z"
+        "atualizado_em": "2026-12-11T10:06:21.909Z"
       },
       "dex_confirmada": {
         "arquivo": "DEX-confirmada.xlsx",
@@ -84,10 +84,10 @@
     "lean_operacionais": 872,
     "planejamento_fonte": 66,
     "planejamentos_operacionais": 58,
-    "atendimentos_em_quarentena": 25,
-    "processos_lean_em_quarentena": 66,
-    "inconsistencias": 58,
-    "inconsistencias_sgt_lean": 58,
+    "atendimentos_em_quarentena": 24,
+    "processos_lean_em_quarentena": 65,
+    "inconsistencias": 57,
+    "inconsistencias_sgt_lean": 57,
     "mentorias_antes_execucao": 0,
     "execucoes_ajustadas": 118,
     "execucoes_ajustadas_fonte": 118,
@@ -108,11 +108,11 @@
     "dex_confirmada_revisar": 1,
     "lean_produto_nao_informado": 15,
     "lean_multiplos_produtos": 3,
-    "mentorias_vinculadas": 819,
-    "vinculos_a_conferir": 25,
-    "atendimentos_com_inconsistencia": 25,
+    "mentorias_vinculadas": 820,
+    "vinculos_a_conferir": 24,
+    "atendimentos_com_inconsistencia": 24,
     "vinculos_provisorios": 10,
-    "inconsistencias_publicadas": 58
+    "inconsistencias_publicadas": 57
   },
   "dados": {
     "sgt": [],
@@ -6109,9 +6109,9 @@
       {
         "id_sgt": "820764",
         "primeira_apropriacao": "2026-09-14",
-        "ultima_apropriacao": "2026-11-30",
-        "horas_apropriadas": 48,
-        "lancamentos": 5
+        "ultima_apropriacao": "2026-12-10",
+        "horas_apropriadas": 76,
+        "lancamentos": 6
       },
       {
         "id_sgt": "816890",
@@ -19459,7 +19459,7 @@
         "data_negociacao": "2026-06-11",
         "data_execucao": "2026-08-17",
         "data_conclusao": "",
-        "data_encerramento": "",
+        "data_encerramento": "2026-12-01",
         "data_cancelamento": "",
         "consultor": "MELL OHANO GUIMARÃES COSTA",
         "data_inicio_prevista": "2026-06-16",
@@ -23913,7 +23913,7 @@
         "data_inicio_prevista": "2026-08-12",
         "data_conclusao_prevista": "2026-12-30",
         "horas_previstas": "76",
-        "horas_apropriadas": "48",
+        "horas_apropriadas": "76",
         "mes": 8,
         "ano_ciclo": 2026,
         "fallback_mentoria": "Sem registro / Pendente",
@@ -25411,7 +25411,7 @@
         "data_negociacao": "2026-06-23",
         "data_execucao": "2026-08-07",
         "data_conclusao": "",
-        "data_encerramento": "",
+        "data_encerramento": "2026-11-23",
         "data_cancelamento": "",
         "consultor": "ISABELLA DE PAULA FARIA MARTINEZ",
         "data_inicio_prevista": "2026-06-24",
@@ -56180,7 +56180,7 @@
         "id": 22578,
         "cnpj": "24127123000156",
         "razao_social": "BLOCK BETON INDUSTRIA DE PRE-MOLDADOS LTDA",
-        "status": "Em preenchimento",
+        "status": "Concluído",
         "mentor": "LEANDRA PEREIRA DA SILVA",
         "mentor_primeiro_nome": "Leandra",
         "alunos": 4,
