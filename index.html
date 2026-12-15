@@ -1454,7 +1454,7 @@ rebuildData();
       for(const r of incomingSgt){if(!r.id||seenSgt.has(r.id)||r.cnpj.length!==14)throw new Error('Identificação SGT ausente, repetida ou inválida.');seenSgt.add(r.id);if(r.data_execucao&&!BMaisPData.isIsoDate(r.data_execucao))throw new Error('Data de Execução SGT inválida no ID '+r.id);}
       for(const r of incomingLean){const id=cleanText(r.id);if(!id||seenLean.has(id)||r.cnpj.length!==14)throw new Error('Identificação LEAN ausente, repetida ou inválida.');seenLean.add(id);}
       CURRENT_DEX=asArray(payload.dados.dex_confirmada).map(r=>({...r}));CURRENT_APROP=asArray(payload.dados.apropriacoes).map(r=>({...r}));DEX_META=payload.origem?.fontes?.dex_confirmada||null;
-      currentSgt=incomingSgt;currentLeanRows=incomingLean;window.currentManualCancels=asArray(payload.dados.cancelamentos_manuais);window.currentTransfers=asArray(payload.dados.transferencias);currentSgtExcluded=asArray(payload.dados.sgt_fora_recorte).map(r=>({...r,id:cleanText(r.id),cnpj:cleanCnpj(r.cnpj),unidade:canonicalUnit(r.unidade)}));currentSourceIssues=asArray(payload.dados.inconsistencias_fonte);
+      currentSgt=incomingSgt;currentLeanRows=incomingLean;window.currentManualCancels=asArray(payload.dados.cancelamentos_manuais);window.currentTransfers=asArray(payload.dados.transferencias);window.currentProrr=asArray(payload.dados.prorrogacoes_mentoria);currentSgtExcluded=asArray(payload.dados.sgt_fora_recorte).map(r=>({...r,id:cleanText(r.id),cnpj:cleanCnpj(r.cnpj),unidade:canonicalUnit(r.unidade)}));currentSourceIssues=asArray(payload.dados.inconsistencias_fonte);
       if(window.setExternalMentorPlanData)window.setExternalMentorPlanData(payload.dados.planejamento_fonte||payload.dados.dados_mentoria,payload.origem?.fontes?.dados_mentoria||{});
       applyMeta(payload);lastPayload=payload;SOURCES_LOADED=true;rebuildData();renderSourceStatus(payload);
       if(Number(payload.version)<5||payload.integridade_versao!==BMaisPData.VERSION)setSync('JSON de versão anterior: gere novamente para alinhar os dados às regras desta atualização.','error');else setSync(`Dados sincronizados · ${fmtDateTime(new Date())}`,'ok');
@@ -1949,6 +1949,14 @@ article .rae-table tbody tr:nth-child(odd) td{background:#fff!important}article 
 .v7-todo,.audit-obs,.std-table .parada-obs,.std-table .atraso-obs,.std-table .tardia-obs,.parada-obs,.atraso-obs,.tardia-obs{display:block!important;background:none!important;border:0!important;padding:0!important;margin:0 0 4px!important;border-radius:0!important;font-size:11px!important;line-height:1.35!important;font-weight:600!important}
 .v7-todo{color:#b42318!important}.audit-obs{color:#3f6212!important}.parada-obs{color:#7f1d1d!important}.atraso-obs,.tardia-obs{color:#b45309!important}
 
+.porte-obs{display:block;color:#475467;font-size:10.5px;font-weight:600;margin-bottom:3px}
+
+.badge-prorr{display:inline-block;background:#e0f2fe;color:#075985;border:1px solid #7dd3fc;border-radius:999px;padding:2px 9px;font-size:10px;font-weight:800;line-height:1.3;margin:3px 0;white-space:normal}
+.gantt-label .badge-prorr,.rae-row .badge-prorr{font-size:9.5px;padding:1px 7px}
+
+.sla-days{background:none!important;border:0!important;padding:0!important;box-shadow:none!important;color:#b42318!important;font-weight:700!important;font-size:10.5px!important}
+.sla-days.pending-soft{color:#b45309!important}
+
 .std-table .badge.canc-manual,.std-table .badge.canc-transf{white-space:normal!important;line-height:1.25;display:inline-block}
 .badge.canc-manual{background:#fde7ef!important;color:#9d174d!important;border:1px dashed #be185d}
 .badge.canc-transf{background:#e0f2fe!important;color:#075985!important;border:1px dashed #0369a1}
@@ -2197,6 +2205,14 @@ const k=document.querySelector('.color-key');if(k&&!/auditoria/.test(k.textConte
 const _r=render;render=function(){const o=_r.apply(this,arguments);try{legend()}catch(e){console.error(e)}return o};
 })();
 
+/* ===== Porte informado manualmente (falta no SGT) — histórico permanente ===== */
+window.PORTE_MANUAL={
+ '820202':{porte:'Micro Empresa',cnpj:'13477064000120',proposta:'0857628/2026',informado_em:'2026-12-15'},
+ '837897':{porte:'Micro Empresa',cnpj:'45177761000151',proposta:'0959625/2026',informado_em:'2026-12-15'}
+};
+window.applyPorteManual=function(){try{if(!Array.isArray(currentSgtExcluded))return;const mv=[];currentSgtExcluded=currentSgtExcluded.filter(r=>{const m=PORTE_MANUAL[String(r.id)];if(m&&!r.porte&&String(r.cnpj||'').replace(/\D/g,'').padStart(14,'0')===m.cnpj){const x={...r,porte:m.porte,porte_origem:'manual'};delete x.motivo_fora_recorte;mv.push(x);return false}return true});if(mv.length){const ids=new Set((currentSgt||[]).map(r=>String(r.id)));currentSgt=[...(currentSgt||[]),...mv.filter(r=>!ids.has(String(r.id)))]}}catch(e){console.error('porte manual',e)}};
+{const _bdrP=buildDataRows;buildDataRows=function(){applyPorteManual();return _bdrP.apply(this,arguments)};}
+if(typeof window.stdObs==='function'){const _so=window.stdObs;window.stdObs=function(r){const o=_so(r);if(!r||r.porte_origem!=='manual')return o;const n=`<span class="porte-obs">Porte informado pela gestão (${esc(r.porte)}), pois falta no SGT. Responsável no SGT: preencher o Porte da contratação.</span>`;return o==='—'?n:n+o};try{stdObs=window.stdObs}catch(e){}}
 /* ===== V7: Dashboard 01 em 6 painéis (rascunho do usuário) ===== */
 (function(){
 const H2=t=>[...document.querySelectorAll('main h2')].find(h=>(h.dataset.orig||h.dataset.t||h.textContent).replace(/\s*\(\d[\d.]*\)\s*$/,'').trim()===t);
@@ -2292,6 +2308,17 @@ function all(){for(const f of [groupKpis,layout,renameAll,groupKpis,execCharts,r
 ['cnpjBusca','propostaBusca'].forEach(id=>{const e=$(id);if(e)e.oninput=()=>render()});
 const _r=render;render=function(){const o=_r.apply(this,arguments);all();return o};
 try{all()}catch(e){}
+})();
+/* ===== Etiqueta: Empresário solicitou prorrogação da Mentoria ===== */
+(function(){
+const dg=x=>String(x||'').replace(/\D/g,'');
+window.prorrInfo=function(r){const L=window.currentProrr||[];if(!L.length||!r)return null;const pr=dg(r.proposta),li=dg(r.lean_id),cn=dg(r.cnpj);return L.find(p=>(pr&&dg(p.proposta)===pr)||(li&&dg(p.lean_id)===li))||null};
+const TAG=p=>`<span class="badge-prorr" title="Informado na planilha prorrogado.xlsx${p&&p.mentor?' · Mentor: '+esc(p.mentor):''}">⏳ ${esc((p&&p.status)||'Empresário solicitou prorrogação da Mentoria')}</span>`;
+function keys(){const L=window.currentProrr||[];const out=[];L.forEach(p=>{const ks=[];if(p.proposta)ks.push(p.proposta);if(p.lean_id)ks.push('LEAN '+p.lean_id,'ID LEAN: '+p.lean_id,'Processo LEAN '+p.lean_id);out.push({p,ks})});return out}
+function tagAll(){const K=keys();if(!K.length)return;const els=document.querySelectorAll('main tr, main .gantt-row, main .rae-row');const K2=K;els.forEach(el=>{if(el.querySelector('.badge-prorr'))return;const t=(el.getAttribute('data-tip')||'')+' '+el.textContent;const hit=K.find(k=>k.ks.some(s=>t.includes(s)));if(!hit)return;let tgt;if(el.tagName==='TR'){const tds=el.querySelectorAll(':scope>td');if(!tds.length)return;tgt=tds[0]}else if(el.classList.contains('gantt-row')){tgt=el.querySelector('.gantt-label')||el.firstElementChild;const tip=el.getAttribute('data-tip');if(tip&&!tip.includes('prorrogação da Mentoria'))el.setAttribute('data-tip',tip+'<div style="margin-top:4px;color:#075985;font-weight:700">⏳ Empresário solicitou prorrogação da Mentoria</div>')}else tgt=el.firstElementChild||el;tgt.insertAdjacentHTML('beforeend','<div>'+TAG(hit.p)+'</div>')})}
+window.prorrTagAll=tagAll;
+const _r=render;render=function(){const o=_r.apply(this,arguments);try{tagAll()}catch(e){console.error(e)}return o};
+try{tagAll()}catch(e){}
 })();
 
 </script>
