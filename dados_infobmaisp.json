@@ -2,7 +2,7 @@
   "schema": "brasil-mais-produtivo-infobmaisp",
   "version": 6,
   "integridade_versao": "2026-12-14.1",
-  "gerado_em": "2026-12-17T13:25:52.791Z",
+  "gerado_em": "2026-12-17T20:02:43.067Z",
   "origem": {
     "provedor": "Importação manual pelo gerador HTML",
     "pasta": "base_dados",
@@ -11,31 +11,31 @@
         "arquivo": "sgt.xlsx",
         "arquivo_padrao": "sgt.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-17T13:25:21.172Z"
+        "atualizado_em": "2026-12-17T18:08:20.046Z"
       },
       "lean": {
         "arquivo": "lean.xlsx",
         "arquivo_padrao": "lean.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-17T13:25:21.168Z"
+        "atualizado_em": "2026-12-17T20:00:58.000Z"
       },
       "dados_mentoria": {
         "arquivo": "dados_mentoria.xlsx",
         "arquivo_padrao": "dados_mentoria.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-17T13:25:21.182Z"
+        "atualizado_em": "2026-12-07T14:26:10.000Z"
       },
       "sgt_producoes": {
         "arquivo": "sgt-completo.xlsx",
         "arquivo_padrao": "sgt-completo.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-17T13:25:21.175Z"
+        "atualizado_em": "2026-12-17T13:21:48.000Z"
       },
       "dex_confirmada": {
         "arquivo": "DEX-confirmada.xlsx",
         "arquivo_padrao": "DEX-confirmada.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-17T13:25:21.166Z"
+        "atualizado_em": "2026-11-30T20:48:08.000Z"
       }
     },
     "historico_execucao": {
@@ -74,20 +74,20 @@
   },
   "contagens": {
     "sgt": 1061,
-    "lean": 875,
+    "lean": 893,
     "dados_mentoria": 58,
     "planejamentos_resolvidos": 58,
     "sgt_fonte": 1061,
     "sgt_fora_recorte": 99,
     "sgt_operacionais": 1061,
-    "lean_fonte": 882,
-    "lean_operacionais": 875,
+    "lean_fonte": 900,
+    "lean_operacionais": 893,
     "planejamento_fonte": 66,
     "planejamentos_operacionais": 58,
     "atendimentos_em_quarentena": 0,
-    "processos_lean_em_quarentena": 36,
-    "inconsistencias": 36,
-    "inconsistencias_sgt_lean": 36,
+    "processos_lean_em_quarentena": 38,
+    "inconsistencias": 38,
+    "inconsistencias_sgt_lean": 38,
     "mentorias_antes_execucao": 0,
     "execucoes_ajustadas": 118,
     "execucoes_ajustadas_fonte": 118,
@@ -106,13 +106,13 @@
     "dex_confirmada_aplicadas": 20,
     "dex_confirmada_divergentes": 0,
     "dex_confirmada_revisar": 1,
-    "lean_produto_nao_informado": 11,
+    "lean_produto_nao_informado": 24,
     "lean_multiplos_produtos": 3,
-    "mentorias_vinculadas": 829,
+    "mentorias_vinculadas": 845,
     "vinculos_a_conferir": 0,
     "atendimentos_com_inconsistencia": 0,
     "vinculos_provisorios": 0,
-    "inconsistencias_publicadas": 36
+    "inconsistencias_publicadas": 38
   },
   "dados": {
     "sgt": [],
@@ -58814,7 +58814,7 @@
         "id": 23232,
         "cnpj": "43359974000179",
         "razao_social": "LANCHES PRODUCOES LTDA",
-        "status": "Concluído",
+        "status": "Em preenchimento",
         "mentor": "FLAVIA ARAUJO DA FONSECA",
         "mentor_primeiro_nome": "Flavia",
         "alunos": 5,
@@ -59252,7 +59252,7 @@
       {
         "id": 24029,
         "cnpj": "06185669000181",
-        "razao_social": "CLAUDIANA RODRIGUES RAMOS DA CRUZ LTDA",
+        "razao_social": "CLAUDIANA RODRIGUES RAMOS DA CRUZ",
         "status": "Concluído",
         "mentor": "Sônia Nunes dos Santos Mendes",
         "mentor_primeiro_nome": "Sônia",
@@ -61554,12 +61554,14 @@
         "status": "Em preenchimento",
         "mentor": "LEANDRA PEREIRA DA SILVA",
         "mentor_primeiro_nome": "Leandra",
-        "alunos": 0,
+        "alunos": 1,
         "data_visita": "2026-11-06",
         "setor_industrial": "Extração e beneficiamento de xisto",
-        "produto": "",
-        "produtos_detectados": [],
-        "produto_validacao": "não informado",
+        "produto": "NOVO B+P EFICIÊNCIA ENERGÉTICA",
+        "produtos_detectados": [
+          "NOVO B+P EFICIÊNCIA ENERGÉTICA"
+        ],
+        "produto_validacao": "identificado",
         "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
         "referencia_fonte": {
           "aba": "Processos",
@@ -61982,6 +61984,356 @@
         "referencia_fonte": {
           "aba": "Processos",
           "linha": 883
+        }
+      },
+      {
+        "id": 25696,
+        "cnpj": "29159244000101",
+        "razao_social": "FLYBRAZIL ROUPAS E UNIFORMES PERSONALIZADOS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "LEANDRA PEREIRA DA SILVA",
+        "mentor_primeiro_nome": "Leandra",
+        "alunos": 0,
+        "data_visita": "2026-11-19",
+        "setor_industrial": "Outros serviços de acabamento em fios, tecidos, artefatos têxteis e peças do vestuário",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 884
+        }
+      },
+      {
+        "id": 25703,
+        "cnpj": "14995698000137",
+        "razao_social": "YORK AMBIENTES MOVEIS PLANEJADOS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "LEANDRA PEREIRA DA SILVA",
+        "mentor_primeiro_nome": "Leandra",
+        "alunos": 0,
+        "data_visita": "2026-12-07",
+        "setor_industrial": "Fabricação de móveis com predominância de madeira",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 885
+        }
+      },
+      {
+        "id": 25705,
+        "cnpj": "07536272000150",
+        "razao_social": "FRIGORIFICO PIRACANJUBA LTDA",
+        "status": "Em preenchimento",
+        "mentor": "LEANDRA PEREIRA DA SILVA",
+        "mentor_primeiro_nome": "Leandra",
+        "alunos": 0,
+        "data_visita": "2026-12-17",
+        "setor_industrial": "Frigorífico - abate de bovinos",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 886
+        }
+      },
+      {
+        "id": 25706,
+        "cnpj": "25238187000197",
+        "razao_social": "F A MARQUES LTDA",
+        "status": "Em preenchimento",
+        "mentor": "LEANDRA PEREIRA DA SILVA",
+        "mentor_primeiro_nome": "Leandra",
+        "alunos": 0,
+        "data_visita": "2026-12-17",
+        "setor_industrial": "Fabricação de outros produtos de metal não especificados anteriormente",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 887
+        }
+      },
+      {
+        "id": 25707,
+        "cnpj": "12592989000159",
+        "razao_social": "MASTER INDUSTRIA E COMERCIO DE PRE MOLDADOS DE CONCRETO LTDA",
+        "status": "Em preenchimento",
+        "mentor": "LEANDRA PEREIRA DA SILVA",
+        "mentor_primeiro_nome": "Leandra",
+        "alunos": 0,
+        "data_visita": "2026-12-08",
+        "setor_industrial": "Fabricação de artefatos de cimento para uso na construção",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 888
+        }
+      },
+      {
+        "id": 25708,
+        "cnpj": "29495672000105",
+        "razao_social": "IMPAKTO SOUND CENTRO AUTOMOTIVO LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Sônia Nunes dos Santos Mendes",
+        "mentor_primeiro_nome": "Sônia",
+        "alunos": 0,
+        "data_visita": "2026-12-08",
+        "setor_industrial": "Fabricação de artefatos diversos de madeira, exceto móveis",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 889
+        }
+      },
+      {
+        "id": 25709,
+        "cnpj": "05324532000106",
+        "razao_social": "BOMLIXO INDUSTRIA E COMERCIO LTDA",
+        "status": "Em preenchimento",
+        "mentor": "LEANDRA PEREIRA DA SILVA",
+        "mentor_primeiro_nome": "Leandra",
+        "alunos": 0,
+        "data_visita": "2026-12-16",
+        "setor_industrial": "Fabricação de embalagens de material plástico",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 890
+        }
+      },
+      {
+        "id": 25712,
+        "cnpj": "44114251000172",
+        "razao_social": "PRODUTOS ITAPURANGA LTDA",
+        "status": "Concluído",
+        "mentor": "Wellington De Souza Borges Júnior",
+        "mentor_primeiro_nome": "Wellington",
+        "alunos": 5,
+        "data_visita": "2026-10-13",
+        "setor_industrial": "Fabricação de farinha de milho e derivados, exceto óleos de milho",
+        "produto": "NOVO B+P MANUFATURA ENXUTA",
+        "produtos_detectados": [
+          "NOVO B+P MANUFATURA ENXUTA"
+        ],
+        "produto_validacao": "identificado",
+        "unidade_operacional": "Escola SENAI Vila Canaã",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 891
+        }
+      },
+      {
+        "id": 25723,
+        "cnpj": "01970626000193",
+        "razao_social": "F. L. BLOCOS E ARTEFATOS DE CONCRETO LTDA",
+        "status": "Concluído",
+        "mentor": "Wellington De Souza Borges Júnior",
+        "mentor_primeiro_nome": "Wellington",
+        "alunos": 5,
+        "data_visita": "2026-12-08",
+        "setor_industrial": "Fabricação de artefatos de cimento para uso na construção",
+        "produto": "NOVO B+P MANUFATURA ENXUTA",
+        "produtos_detectados": [
+          "NOVO B+P MANUFATURA ENXUTA"
+        ],
+        "produto_validacao": "identificado",
+        "unidade_operacional": "Escola SENAI Vila Canaã",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 892
+        }
+      },
+      {
+        "id": 25730,
+        "cnpj": "49803717000160",
+        "razao_social": "ITAMARMORES E GRANITOS ITABERAI LTDA",
+        "status": "Concluído",
+        "mentor": "Wellington De Souza Borges Júnior",
+        "mentor_primeiro_nome": "Wellington",
+        "alunos": 6,
+        "data_visita": "2026-11-18",
+        "setor_industrial": "Aparelhamento de placas e execução de trabalhos em mármore, granito, ardósia e outras pedras",
+        "produto": "NOVO B+P MANUFATURA ENXUTA",
+        "produtos_detectados": [
+          "NOVO B+P MANUFATURA ENXUTA"
+        ],
+        "produto_validacao": "identificado",
+        "unidade_operacional": "Escola SENAI Vila Canaã",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 893
+        }
+      },
+      {
+        "id": 25731,
+        "cnpj": "33372786000127",
+        "razao_social": "33.372.786 UEZIO ALVES DA SILVA",
+        "status": "Em preenchimento",
+        "mentor": "DIANINY DE CASSIA SOUSA MENDES",
+        "mentor_primeiro_nome": "Dianiny",
+        "alunos": 0,
+        "data_visita": "2026-10-26",
+        "setor_industrial": "Fabricação de produtos de panificação industrial",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Escola SENAI Vila Canaã",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 894
+        }
+      },
+      {
+        "id": 25732,
+        "cnpj": "33805079000187",
+        "razao_social": "PANIFICADORA SR. PADEIRO LTDA",
+        "status": "Em preenchimento",
+        "mentor": "DIANINY DE CASSIA SOUSA MENDES",
+        "mentor_primeiro_nome": "Dianiny",
+        "alunos": 0,
+        "data_visita": "2026-10-27",
+        "setor_industrial": "Fabricação de produtos de panificação industrial",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Escola SENAI Vila Canaã",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 895
+        }
+      },
+      {
+        "id": 25733,
+        "cnpj": "00968099000110",
+        "razao_social": "PANIFICADORA 5 IRMAOS LTDA.",
+        "status": "Em preenchimento",
+        "mentor": "DIANINY DE CASSIA SOUSA MENDES",
+        "mentor_primeiro_nome": "Dianiny",
+        "alunos": 0,
+        "data_visita": "2026-10-28",
+        "setor_industrial": "Fabricação de produtos de padaria e confeitaria com predominância de produção própria",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Escola SENAI Vila Canaã",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 896
+        }
+      },
+      {
+        "id": 25735,
+        "cnpj": "14645529000177",
+        "razao_social": "ATM COMERCIO DE UNIFORMES CONFECCAO E BORDADOS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Sônia Nunes dos Santos Mendes",
+        "mentor_primeiro_nome": "Sônia",
+        "alunos": 0,
+        "data_visita": "2026-12-04",
+        "setor_industrial": "Outros serviços de acabamento em fios, tecidos, artefatos têxteis e peças do vestuário",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 897
+        }
+      },
+      {
+        "id": 25737,
+        "cnpj": "52907594000112",
+        "razao_social": "ALLURE CONFECCOES LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Sônia Nunes dos Santos Mendes",
+        "mentor_primeiro_nome": "Sônia",
+        "alunos": 0,
+        "data_visita": "2026-12-04",
+        "setor_industrial": "Confecção de peças do vestuário, exceto roupas íntimas e as confeccionadas sob medida",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Faculdade de Tecnologia SENAI Ítalo Bologna",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 898
+        }
+      },
+      {
+        "id": 25738,
+        "cnpj": "16492678000179",
+        "razao_social": "L G MENDONCA DIVISORIAS E SERVICOS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "DIANINY DE CASSIA SOUSA MENDES",
+        "mentor_primeiro_nome": "Dianiny",
+        "alunos": 0,
+        "data_visita": "2027-10-01",
+        "setor_industrial": "Instalação de portas, janelas, tetos, divisórias e armários embutidos de qualquer material",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Escola SENAI Vila Canaã",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 899
+        }
+      },
+      {
+        "id": 25739,
+        "cnpj": "18174509000116",
+        "razao_social": "TB LAGARES SERVICOS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Viviany Francisca da Paz Nunes",
+        "mentor_primeiro_nome": "Viviany",
+        "alunos": 0,
+        "data_visita": "2026-12-02",
+        "setor_industrial": "Fabricação de outros produtos de metal não especificados anteriormente",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
+        "unidade_operacional": "Escola SENAI Dr. Celso Charuri",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 900
+        }
+      },
+      {
+        "id": 25740,
+        "cnpj": "33706261000180",
+        "razao_social": "DESIGN STONE MARMORES & GRANITOS LTDA",
+        "status": "Em preenchimento",
+        "mentor": "Wellington De Souza Borges Júnior",
+        "mentor_primeiro_nome": "Wellington",
+        "alunos": 4,
+        "data_visita": "2026-11-11",
+        "setor_industrial": "Aparelhamento de pedras para construção, exceto associado à extração",
+        "produto": "NOVO B+P MANUFATURA ENXUTA",
+        "produtos_detectados": [
+          "NOVO B+P MANUFATURA ENXUTA"
+        ],
+        "produto_validacao": "identificado",
+        "unidade_operacional": "Escola SENAI Vila Canaã",
+        "referencia_fonte": {
+          "aba": "Processos",
+          "linha": 901
         }
       }
     ],
