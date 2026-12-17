@@ -2,7 +2,7 @@
   "schema": "brasil-mais-produtivo-infobmaisp",
   "version": 6,
   "integridade_versao": "2026-12-14.1",
-  "gerado_em": "2026-12-17T20:02:43.067Z",
+  "gerado_em": "2026-12-17T20:37:41.227Z",
   "origem": {
     "provedor": "Importação manual pelo gerador HTML",
     "pasta": "base_dados",
@@ -17,7 +17,7 @@
         "arquivo": "lean.xlsx",
         "arquivo_padrao": "lean.xlsx",
         "criado_em": null,
-        "atualizado_em": "2026-12-17T20:00:58.000Z"
+        "atualizado_em": "2026-12-17T20:36:35.000Z"
       },
       "dados_mentoria": {
         "arquivo": "dados_mentoria.xlsx",
@@ -106,7 +106,7 @@
     "dex_confirmada_aplicadas": 20,
     "dex_confirmada_divergentes": 0,
     "dex_confirmada_revisar": 1,
-    "lean_produto_nao_informado": 24,
+    "lean_produto_nao_informado": 25,
     "lean_multiplos_produtos": 3,
     "mentorias_vinculadas": 845,
     "vinculos_a_conferir": 0,
@@ -58814,7 +58814,7 @@
         "id": 23232,
         "cnpj": "43359974000179",
         "razao_social": "LANCHES PRODUCOES LTDA",
-        "status": "Em preenchimento",
+        "status": "Concluído",
         "mentor": "FLAVIA ARAUJO DA FONSECA",
         "mentor_primeiro_nome": "Flavia",
         "alunos": 5,
@@ -62322,14 +62322,12 @@
         "status": "Em preenchimento",
         "mentor": "Wellington De Souza Borges Júnior",
         "mentor_primeiro_nome": "Wellington",
-        "alunos": 4,
+        "alunos": 0,
         "data_visita": "2026-11-11",
         "setor_industrial": "Aparelhamento de pedras para construção, exceto associado à extração",
-        "produto": "NOVO B+P MANUFATURA ENXUTA",
-        "produtos_detectados": [
-          "NOVO B+P MANUFATURA ENXUTA"
-        ],
-        "produto_validacao": "identificado",
+        "produto": "",
+        "produtos_detectados": [],
+        "produto_validacao": "não informado",
         "unidade_operacional": "Escola SENAI Vila Canaã",
         "referencia_fonte": {
           "aba": "Processos",
